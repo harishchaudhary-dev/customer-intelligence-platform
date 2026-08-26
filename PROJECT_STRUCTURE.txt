@@ -1,0 +1,20 @@
+customer_rfm_streamlit/
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+├── .streamlit_config.toml
+├── notebooks_Customer_RFM.ipynb
+├── PROJECT_STRUCTURE.txt
+├── src/
+│   ├── __init__.py
+│   ├── data_pipeline.py
+│   ├── rfm.py
+│   └── analytics.py
+└── ui/
+    ├── __init__.py
+    ├── components.py
+    ├── dashboard.py
+    ├── customers.py
+    ├── products.py
+    └── quality.py
